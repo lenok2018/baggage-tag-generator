@@ -1,0 +1,13 @@
+.barcode {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 0;
+    height: 70px;
+}
+
+.barcode-bar {
+    height: 58px;
+    background-color: #000;
+    flex-shrink: 0;
+}
